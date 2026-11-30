@@ -1,0 +1,32 @@
+export const demoSupplierProfiles = [
+  {
+    id: 'supplier-metalurgica',
+    company: 'Metalúrgica Horizonte',
+    approved: true,
+    region: 'Campinas · SP',
+    description: 'Usinagem e conformação para componentes seriados.',
+    capabilities: ['Usinagem CNC', 'Aço carbono', 'Torneamento'],
+    matchTerms: ['aço carbono', 'flange', 'a105', 'eixo usinado', 'sae 1045', 'bucha de bronze', 'torneamento', 'usinagem'],
+    responseWindow: 'Retorno em até 2 dias úteis',
+  },
+  {
+    id: 'supplier-fundicao',
+    company: 'Fundição Norte',
+    approved: true,
+    region: 'Joinville · SC',
+    description: 'Fundidos de bronze e componentes de reposição.',
+    capabilities: ['Fundição', 'Bronze SAE 660', 'Buchas e flanges'],
+    matchTerms: ['bronze', 'bucha', 'sae 660', 'aço carbono', 'flange', 'fundição'],
+    responseWindow: 'Retorno em até 3 dias úteis',
+  },
+  {
+    id: 'supplier-usinagem',
+    company: 'Usinagem Central',
+    approved: true,
+    region: 'Sorocaba · SP',
+    description: 'Peças usinadas sob desenho e lotes técnicos.',
+    capabilities: ['Eixos', 'Tolerância h7', 'Aço SAE 1045'],
+    matchTerms: ['eixo usinado', 'sae 1045', 'usinagem', 'aço carbono', 'tolerância h7', 'flange'],
+    responseWindow: 'Retorno em até 2 dias úteis',
+  },
+]
